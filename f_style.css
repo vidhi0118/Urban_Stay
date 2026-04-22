@@ -1,0 +1,37 @@
+.features-section {
+  background: linear-gradient(135deg, #f3e8ff, #f5d0fe);
+  padding: 60px 20px;
+  color: #333;
+}
+
+.features-section h2 {
+  font-weight: 600;
+  color: #7b1fa2;
+}
+
+.feature-card {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 16px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  height: 10%;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+}
+
+.feature-card h4 {
+  color: #6a1b9a;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.feature-card.pink     { background-color: #ffe0f0; }
+.feature-card.purple   { background-color: #ede7f6; }
+.feature-card.indigo   { background-color: #e0f7fa; }
+.feature-card.rose     { background-color: #fbb6ce; }
+.feature-card.violet   { background-color: #e9d5ff; }
+.feature-card.lavender { background-color: #f3e5f5; }
